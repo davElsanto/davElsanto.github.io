@@ -4,14 +4,20 @@ import { hasCases, hasCv, hasLearning } from './visibility';
 
 describe('hasCases', () => {
 	it('es false sin casos', () => expect(hasCases({ ...profile, cases: [] })).toBe(false));
-	it('es true con casos', () => expect(hasCases(profile)).toBe(true));
+	it('es true con casos', () =>
+		expect(
+			hasCases({
+				...profile,
+				cases: [{ title: 't', problem: 'p', solution: 's', result: 'r', tech: [] }]
+			})
+		).toBe(true));
 });
 
 describe('hasCv', () => {
 	it('es false si undefined', () => expect(hasCv({ ...profile, cvUrl: undefined })).toBe(false));
 	it('es false si vacío', () => expect(hasCv({ ...profile, cvUrl: '' })).toBe(false));
 	it('es false si solo espacios', () => expect(hasCv({ ...profile, cvUrl: '  ' })).toBe(false));
-	it('es true con url', () => expect(hasCv(profile)).toBe(true));
+	it('es true con url', () => expect(hasCv({ ...profile, cvUrl: '/cv.pdf' })).toBe(true));
 });
 
 describe('hasLearning', () => {

@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 
 const file = new URL('../src/lib/data/profile.ts', import.meta.url);
 const content = readFileSync(file, 'utf8');
-const placeholders = ['Tu Nombre', 'tuusuario', 'tu@correo.com'];
+const placeholders = ['Tu Nombre', 'tuusuario', 'tu@correo.com', 'Ciudad, País', 'Empresa Ejemplo', 'Compañía Muestra', 'Integración de pedidos con SAP', 'Optimización de consultas lentas', 'Migración de aplicación a IIS', 'Modernización de módulo VB6'];
 const found = placeholders.filter((p) => content.includes(p));
 
 if (found.length > 0) {

@@ -23,37 +23,103 @@ export type Profile = {
 };
 
 export const profile: Profile = {
-	name: 'Tu Nombre',
+	name: 'David Santos (davElsanto)',
 	role: 'Analista de Aplicaciones y Desarrollador Fullstack',
 	summary:
 		'Soporte y evolución de sistemas empresariales, con foco en integraciones con SAP mediante APIs en C#/.NET, optimización de SQL Server y administración de aplicaciones en IIS.',
-	location: 'Ciudad, País',
-	cvUrl: '/cv.pdf',
+	location: 'Guayaquil, Ecuador',
 	contact: {
-		email: 'tu@correo.com',
-		linkedin: 'https://www.linkedin.com/in/tuusuario',
-		github: 'https://github.com/tuusuario'
+		email: 'dev-des@outlook.com',
+		linkedin: 'https://www.linkedin.com/in/david-santos-sulca-3b33341b2',
+		github: 'https://github.com/davElsanto'
 	},
 	experience: [
 		{
 			title: 'Analista de Aplicaciones',
-			company: 'Empresa Ejemplo S.A.',
-			period: '2020 - Actualidad',
+			company: 'TONICORP',
+			period: 'Abr. 2025 - Actualidad',
 			highlights: [
-				'Soporte y evolución de sistemas empresariales críticos.',
-				'Desarrollo de APIs en C# para la integración con SAP.',
-				'Administración de aplicaciones publicadas en IIS.',
-				'Análisis y optimización de consultas en SQL Server.'
+				'Soporte y evolución de sistemas empresariales.',
+				'Integración de aplicaciones con SAP mediante APIs en C#/.NET.',
+				'Administración y soporte de aplicaciones publicadas en IIS.',
+				'Análisis y optimización de bases de datos SQL Server.',
+				'Mantenimiento de aplicaciones legacy en VB6 y ASP.NET Web Forms.',
+				'Desarrollo de nuevas soluciones con Flutter.'
 			]
 		},
 		{
-			title: 'Desarrollador Fullstack',
-			company: 'Compañía Muestra Ltda.',
-			period: '2016 - 2020',
+			title: 'Ingeniero de Software',
+			company: 'Integrity Solutions · Clientes: Torres y Torres, Banco Bolivariano',
+			period: 'May. 2023 - Sept. 2024',
 			highlights: [
-				'Mantenimiento de aplicaciones legacy en VB6 y ASP.NET Web Forms.',
-				'Desarrollo de módulos nuevos en C# y SQL Server.',
-				'Documentación y traspaso de conocimiento al equipo de soporte.'
+				'Desarrollo backend en .NET, Laravel y Java.',
+				'Desarrollo frontend en .NET, PHP (legacy), JavaScript, Angular e Ionic.',
+				'Mantenimiento y creación de procedimientos almacenados en SQL Server.',
+				'Manejo de repositorios con Git y coordinación de equipos pequeños.'
+			]
+		},
+		{
+			title: 'Ingeniero de Software',
+			company: 'Viamatica · Cliente: Banco de Guayaquil',
+			period: 'Jul. 2022 - May. 2023',
+			highlights: [
+				'Desarrollo backend de aplicación web en .NET y JavaScript.',
+				'Manejo de repositorios con Git.'
+			]
+		},
+		{
+			title: 'Ingeniero de Software',
+			company: 'Netby · Cliente: Banco Produbanco',
+			period: 'Oct. 2021 - Mar. 2022',
+			highlights: [
+				'Desarrollo backend de aplicaciones .NET.',
+				'Desarrollo de tareas automatizadas (BAT).',
+				'Manejo de repositorios con Git.'
+			]
+		},
+		{
+			title: 'Desarrollador Full Stack',
+			company: 'Plugthem S.A.',
+			period: 'Jun. 2021 - Ago. 2021',
+			highlights: [
+				'Desarrollo de APIs backend en Laravel.',
+				'Desarrollo frontend de aplicación web en Angular.',
+				'Manejo de repositorios con Git.'
+			]
+		},
+		{
+			title: 'Analista de Sistemas',
+			company: 'Comercial Kywi S.A.',
+			period: 'Oct. 2018 - Sept. 2020',
+			highlights: []
+		},
+		{
+			title: 'Desarrollador Full Stack',
+			company: 'Relative Engine',
+			period: 'Ago. 2017 - Ago. 2018',
+			highlights: [
+				'Desarrollo backend en Java, ASP.NET y .NET Core con C#.',
+				'Desarrollo frontend en Angular, Bootstrap, Kendo UI, jQuery y JavaScript.',
+				'Mantenimiento de bases de datos SQL Server.',
+				'CI/CD con Jenkins y seguimiento de incidencias con Mantis y Bugzilla.'
+			]
+		},
+		{
+			title: 'Desarrollador Web',
+			company: 'Freelance',
+			period: 'Mar. 2017 - Jun. 2017',
+			highlights: [
+				'Desarrollo web para el Ministerio del Ambiente con WordPress.',
+				'Mantenimiento de bases de datos MySQL.'
+			]
+		},
+		{
+			title: 'Desarrollador Frontend',
+			company: 'Tipti',
+			period: 'Jul. 2016 - Feb. 2017',
+			highlights: [
+				'Desarrollo frontend con Ionic Framework.',
+				'Manejo de repositorios con GitLab.'
 			]
 		}
 	],
@@ -99,40 +165,7 @@ export const profile: Profile = {
 			tags: ['Flutter', 'Dart', 'Móvil']
 		}
 	],
-	cases: [
-		{
-			title: 'Integración de pedidos con SAP',
-			problem: 'Los pedidos se cargaban manualmente en SAP, con retrasos y errores de digitación.',
-			solution:
-				'Se desarrolló una API en C#/.NET que valida los pedidos y los envía a SAP, con registro de cada intento.',
-			result: 'Se eliminó la carga manual y se redujeron los errores de digitación.',
-			tech: ['C#', '.NET', 'SAP', 'SQL Server']
-		},
-		{
-			title: 'Optimización de consultas lentas',
-			problem: 'Un reporte operativo tardaba varios minutos y bloqueaba a otros usuarios.',
-			solution:
-				'Se analizaron los planes de ejecución, se crearon índices y se reescribieron consultas críticas.',
-			result: 'El reporte pasó de minutos a pocos segundos.',
-			tech: ['SQL Server', 'T-SQL']
-		},
-		{
-			title: 'Migración de aplicación a IIS',
-			problem: 'Una aplicación web dependía de un servidor antiguo sin soporte.',
-			solution:
-				'Se migró a un servidor nuevo con IIS, se ajustaron pools y certificados y se documentó el despliegue.',
-			result: 'Se retiró el servidor antiguo y el despliegue quedó documentado y repetible.',
-			tech: ['IIS', 'ASP.NET Web Forms', 'Windows Server']
-		},
-		{
-			title: 'Modernización de módulo VB6',
-			problem: 'Un módulo en VB6 era difícil de mantener y no se integraba con otros sistemas.',
-			solution:
-				'Se expuso su lógica mediante una API en C# y se mantuvo la interfaz existente mientras se migraba por etapas.',
-			result: 'Menor riesgo operativo y una ruta clara de migración.',
-			tech: ['VB6', 'C#', '.NET', 'SQL Server']
-		}
-	],
+	cases: [],
 	learning: [
 		{ name: 'SAP (módulos funcionales)' },
 		{

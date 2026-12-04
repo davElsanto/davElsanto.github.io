@@ -20,6 +20,7 @@
 				<p class="text-muted-foreground text-sm tabular-nums">{item.period}</p>
 				<h3 class="mt-1 text-lg font-semibold tracking-tight">{item.title}</h3>
 				<p class="text-muted-foreground text-sm">{item.company}</p>
+				{#if item.highlights.length > 0}
 				<ul class="text-foreground/80 mt-4 space-y-2 text-sm leading-relaxed sm:text-base">
 					{#each item.highlights as highlight (highlight)}
 						<li class="flex gap-3">
@@ -28,6 +29,7 @@
 						</li>
 					{/each}
 				</ul>
+				{/if}
 			</li>
 		{/each}
 	</ol>
