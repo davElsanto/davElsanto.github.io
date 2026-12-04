@@ -16,7 +16,7 @@
 		{#each cases as item (item.title)}
 			<Card.Root class="h-full">
 				<Card.Header>
-					<Card.Title class="text-base font-semibold">{item.title}</Card.Title>
+					<Card.Title class="text-base font-semibold"><h3>{item.title}</h3></Card.Title>
 				</Card.Header>
 				<Card.Content class="flex-1">
 					<dl class="space-y-4">

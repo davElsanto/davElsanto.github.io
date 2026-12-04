@@ -25,7 +25,7 @@
 	</p>
 	<div class="mt-10 flex flex-wrap gap-3">
 		{#if hasCv(profile)}
-			<Button href={profile.cvUrl} download size="lg" class="px-4">
+			<Button href={profile.cvUrl} download="cv.pdf" size="lg" class="px-4">
 				<Download data-icon="inline-start" />
 				Descargar CV
 			</Button>

@@ -42,7 +42,7 @@
 					>
 						<Icon class="size-5" />
 					</div>
-					<Card.Title class="text-base font-semibold">{skill.name}</Card.Title>
+					<Card.Title class="text-base font-semibold"><h3>{skill.name}</h3></Card.Title>
 				</Card.Header>
 				<Card.Content class="flex flex-1 flex-col gap-4">
 					<p class="text-muted-foreground leading-relaxed">{skill.description}</p>

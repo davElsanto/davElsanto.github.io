@@ -26,6 +26,14 @@ Todo el contenido está en `portafolio/src/lib/data/profile.ts`: datos personale
 
 Sustituye `portafolio/static/cv.pdf` por tu archivo, conservando el mismo nombre.
 
+## Antes de publicar
+
+- [ ] Reemplazar todos los campos de `profile.ts`: nombre, contacto, experiencia (con periodos), especialidades, casos y aprendizaje.
+- [ ] Reemplazar `portafolio/static/cv.pdf` por tu CV.
+- [ ] Revisar el texto de Contacto (disponibilidad) en `Contact.svelte`.
+
+El despliegue falla mientras queden datos de ejemplo en `profile.ts` (`npm run check:placeholders`).
+
 ## Publicar
 
 1. Crea en GitHub un repositorio llamado `usuario.github.io` (reemplaza `usuario` por tu usuario). Se sirve en la raíz del dominio.

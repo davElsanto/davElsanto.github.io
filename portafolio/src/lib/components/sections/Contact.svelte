@@ -48,6 +48,7 @@
 							<span class="min-w-0 flex-1">
 								<span class="text-muted-foreground block text-xs">{link.label}</span>
 								<span class="block truncate font-medium">{link.value}</span>
+								{#if link.external}<span class="sr-only">(abre en una pestaña nueva)</span>{/if}
 							</span>
 							<ArrowUpRight
 								class="text-muted-foreground size-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
