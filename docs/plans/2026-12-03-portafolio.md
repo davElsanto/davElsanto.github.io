@@ -50,16 +50,17 @@
 
 **Interfaces:**
 - Produces:
-  - `type Profile = { name: string; role: string; summary: string; location?: string; cvUrl?: string; contact: { email: string; linkedin?: string; github?: string }; experience: Experience[]; skills: Skill[]; cases: Case[] }`
+  - `type Profile = { name: string; role: string; summary: string; location?: string; cvUrl?: string; contact: { email: string; linkedin?: string; github?: string }; experience: Experience[]; skills: Skill[]; cases: Case[]; learning?: Learning[] }`
+  - `type Learning = { name: string; note?: string }`
   - `type Experience = { title: string; company: string; period: string; highlights: string[] }`
   - `type Skill = { name: string; description: string; icon: string; tags: string[] }` (`icon` = nombre de ícono lucide)
   - `type Case = { title: string; problem: string; solution: string; result: string; tech: string[] }`
   - `export const profile: Profile`
-  - `hasCases(p: Profile): boolean`, `hasCv(p: Profile): boolean` en `visibility.ts`
+  - `hasCases(p: Profile): boolean`, `hasCv(p: Profile): boolean`, `hasLearning(p: Profile): boolean` en `visibility.ts`
 
-- [ ] **Step 1:** Tests: `hasCases({...profile, cases: []}) === false`; `hasCases(profile) === true`; `hasCv({...profile, cvUrl: undefined}) === false`; `hasCv({...profile, cvUrl: '  '}) === false`; `hasCv(profile) === true`.
+- [ ] **Step 1:** Tests: `hasCases({...profile, cases: []}) === false`; `hasCases(profile) === true`; `hasCv({...profile, cvUrl: undefined}) === false`; `hasCv({...profile, cvUrl: '  '}) === false`; `hasCv(profile) === true`; `hasLearning({...profile, learning: undefined}) === false`; `hasLearning({...profile, learning: []}) === false`; `hasLearning(profile) === true`.
 - [ ] **Step 2:** `npx vitest run src/lib/data` → FAIL (módulo inexistente).
-- [ ] **Step 3:** Implementar tipos y `profile` con datos de ejemplo: 2 cargos, 6 especialidades (Integración SAP, APIs C#/.NET, SQL Server, IIS, Legacy VB6/Web Forms, Flutter), 4 casos, `cvUrl: '/cv.pdf'`. Implementar `visibility.ts`.
+- [ ] **Step 3:** Implementar tipos y `profile` con datos de ejemplo: 2 cargos, 6 especialidades (Integración SAP, APIs C#/.NET, SQL Server, IIS, Legacy VB6/Web Forms, Flutter), 4 casos, `cvUrl: '/cv.pdf'`, `learning: [{ name: 'SAP (módulos funcionales)' }, { name: 'ABAP', note: 'Profundizando en desarrollo ABAP para ampliar las integraciones que hoy hago desde C#/.NET.' }]`. La especialidad "Integración SAP" describe integración vía APIs C#/.NET; ABAP NO aparece en `skills` ni en sus tags. Implementar `visibility.ts`.
 - [ ] **Step 4:** `npx vitest run src/lib/data` → PASS.
 - [ ] **Step 5:** Commit `feat: modelo de datos del perfil`.
 
@@ -70,12 +71,13 @@
 - Modify: `portafolio/src/routes/+page.svelte`, `portafolio/src/app.html` (`lang="es"`)
 
 **Interfaces:**
-- Consumes: `profile`, `hasCases`, `hasCv` (Task 2).
+- Consumes: `profile`, `hasCases`, `hasCv`, `hasLearning` (Task 2).
 - Cada sección recibe props tipadas (`{ profile }` o su subconjunto) y tiene `id` de ancla: `inicio`, `experiencia`, `especialidades`, `casos`, `contacto`.
 
 - [ ] **Step 1:** Header fijo con navegación por anclas y `ModeToggle` (patrón de la doc de shadcn-svelte con mode-watcher).
 - [ ] **Step 2:** Hero: nombre, rol, resumen; `Button` "Descargar CV" solo si `hasCv`, `Button variant="outline"` "Contacto" → `#contacto`.
 - [ ] **Step 3:** Experience: línea de tiempo vertical; Skills: grid `Card` 1/2/3 columnas con ícono y `Badge`s; Cases (solo si `hasCases`): `Card` con Problema / Solución / Resultado y `Badge`s de tecnología; Contact: tarjeta con enlaces mailto/LinkedIn/GitHub.
+- [ ] **Step 3b:** Bloque "En aprendizaje" dentro de la sección Especialidades, debajo del grid (solo si `hasLearning`): cada ítem con su nombre, `note` si existe y `Badge variant="secondary"` con texto "En aprendizaje". Visualmente subordinado a las especialidades.
 - [ ] **Step 4:** `+page.svelte` compone las secciones; `<svelte:head>` con `<title>` y `meta description`.
 - [ ] **Step 5:** Verificar: `npm run check` sin errores y `npm run build` OK.
 - [ ] **Step 6:** Revisión visual en `npm run preview` a 1280px y 375px, modo claro y oscuro (ver Review Focus).

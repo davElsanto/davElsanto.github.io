@@ -24,6 +24,7 @@ Sitio personal publicado en `tuusuario.github.io` que presente al usuario (Anali
 - Una sola página con secciones: Inicio, Experiencia (línea de tiempo), Especialidades (tarjetas), Casos de trabajo (3–5 tarjetas con badges), Contacto.
 - Botones "Descargar CV" (PDF en `static/`) y "Contacto" en el inicio.
 - Modo claro/oscuro (mode-watcher), responsive.
+- Bloque "En aprendizaje" (SAP módulos funcionales, ABAP) con badge secundario; ABAP no se presenta como especialidad dominada. "Integración SAP" se mantiene como especialidad (vía APIs C#/.NET). Ajuste del usuario recibido el 2026-12-03.
 - Contenido en `src/lib/data/profile.ts`.
 - Despliegue con GitHub Actions (`actions/deploy-pages`); sin `base path` porque es el repo `usuario.github.io`.
 
